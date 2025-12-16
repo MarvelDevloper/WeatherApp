@@ -1,0 +1,280 @@
+@font-face {
+    font-family: custom-font;
+    src: url('../font/Oswald-VariableFont_wght.ttf');
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 0;
+}
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    /* IMPORTANT */
+    z-index: -1;
+}
+
+.fullscreen {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    margin-bottom: 2rem;
+    gap: 10px;
+    color: white;
+    text-align: center;
+
+
+
+    display: flex;
+    margin-top: 3rem;
+    flex-direction: column;
+    width: 100vw;
+    font-family: custom-font;
+    height: 100vh;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.textfield {
+    border: 2px solid black;
+    border-radius: 1rem;
+    box-shadow: 1px 0px 3px 0px;
+    height: 7rem;
+    font-size: 4rem;
+    width: 40rem;
+    padding: 1rem;
+}
+
+.searchCity {
+    border: 2px solid black;
+    border-radius: 0.5rem;
+    height: 7rem;
+    width: 6rem;
+    box-shadow: 1px 0px 3px 0px;
+}
+
+.searchCity:hover {
+    background-color: lightcyan;
+    margin-left: 1rem;
+    transform: scale(1.1);
+}
+
+.textfield::placeholder {
+    color: black;
+    font-size: 2rem;
+    padding: 1rem;
+}
+
+.textfield::content{
+    font-size: 2rem;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cardlist {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-items: center;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    font-weight: normal;
+    text-align: center;
+    grid-template-rows: repeat(2, 1fr);
+}
+
+
+.card {
+    border-radius: 0.5rem;
+    height: 20rem;
+    width: 25rem;
+    display: flex;
+    background-color: white;
+    color: black;
+    box-shadow: 0.1rem 0rem 0.3rem 0rem white;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-items: center;
+    border: 0.1rem solid black;
+}
+
+
+.card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+    color: #555;
+}
+
+.card p {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.country-name {
+    font-size: 3.5rem;
+    color: black;
+}
+
+@media screen and (max-width:800px) {
+    html {
+        font-size: 5px;
+    }
+
+    .main-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        font-weight: normal;
+        text-align: center;
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    .searchCity {
+        border: 2px solid black;
+        border-radius: 0.5rem;
+        height: 7rem;
+        width: 10rem;
+        box-shadow: 1px 0px 3px 0px;
+    }
+
+    .searchCity:hover {
+        background-color: lightcyan;
+        margin-left: 1rem;
+        transform: scale(1.1);
+    }
+
+    .textfield::placeholder {
+        color: black;
+        font-size: 2rem;
+    }
+
+}
+
+
+
+@media screen and (max-width:700px) {
+    html {
+        font-size: 5px;
+    }
+
+    .main-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        font-weight: normal;
+        text-align: center;
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    .textfield {
+        border: 2px solid black;
+        border-radius: 1rem;
+        box-shadow: 1px 0px 3px 0px;
+        height: 7rem;
+        width: 40rem;
+    }
+
+    .searchCity {
+        border: 2px solid black;
+        border-radius: 0.5rem;
+        height: 7rem;
+        width: 10rem;
+        box-shadow: 1px 0px 3px 0px;
+    }
+
+    .searchCity:hover {
+        background-color: lightcyan;
+        margin-left: 1rem;
+        transform: scale(1.1);
+    }
+
+    .textfield::placeholder {
+        color: black;
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width:1149px) {
+    html {
+        font-size: 8px;
+    }
+
+    .main-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        font-weight: normal;
+        text-align: center;
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    .textfield {
+        border: 2px solid black;
+        border-radius: 1rem;
+        box-shadow: 1px 0px 3px 0px;
+        height: 7rem;
+        width: 40rem;
+    }
+
+    .searchCity {
+        border: 2px solid black;
+        border-radius: 0.5rem;
+        height: 7rem;
+        width: 10rem;
+        box-shadow: 1px 0px 3px 0px;
+    }
+
+    .searchCity:hover {
+        background-color: lightcyan;
+        margin-left: 1rem;
+        transform: scale(1.1);
+    }
+
+    .textfield::placeholder {
+        color: black;
+        font-size: 2rem;
+    }
+}
