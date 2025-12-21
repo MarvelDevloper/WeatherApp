@@ -88,9 +88,9 @@ async function getWeather(city = "mumbai") {
     }
 }
 
-(function callWeather() {
-    getWeather('London')
-})()
+// (function callWeather() {
+//     getWeather('London')
+// })()
 
 
 document.querySelector('.searchCity').addEventListener('click', () => {

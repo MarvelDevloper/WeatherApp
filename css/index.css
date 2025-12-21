@@ -16,6 +16,7 @@ html {
 body {
     min-height: 100vh;
     overflow-x: hidden;
+    overflow-y: auto;
 }
 
 body::before {
@@ -44,6 +45,7 @@ body::before {
     position: relative;
     z-index: 1;
     display: flex;
+    justify-content: flex-start;
     margin-bottom: 2rem;
     gap: 10px;
     color: white;
@@ -56,7 +58,8 @@ body::before {
     flex-direction: column;
     width: 100vw;
     font-family: custom-font;
-    height: 100vh;
+    min-height: 100vh;   /* ✅ allow it to grow */
+    height: auto;   
     gap: 5rem;
     justify-content: center;
     align-items: center;
